@@ -21,10 +21,10 @@
     <path d="M115.1 174 L115.1 169.3 C128.51 166.9 144.602 169.5 159.8 168.3 L159.8 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
     <path d="M172.1 174 L172.1 154.6 C185.45 152.2 201.47 154.79999999999998 216.6 153.6 L216.6 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
     <path d="M229.1 174 L229.1 139 C242.42 136.6 258.404 139.2 273.5 138 L273.5 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
-    <path d="M285.8 174 L285.8 125.5 C299.09000000000003 123.1 315.038 125.7 330.1 124.5 L330.1 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
-    <path d="M342.5 174 L342.5 124.3 C355.79 121.89999999999999 371.738 124.5 386.8 123.3 L386.8 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
-    <path d="M399 174 L399 94.9 C412.32 92.5 428.304 95.10000000000001 443.4 93.9 L443.4 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
-    <path d="M455.4 174 L455.4 49.2 C468.78 46.800000000000004 484.83599999999996 49.400000000000006 500 48.2 L500 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
+    <path d="M285.8 174 L285.8 124.4 C299.09000000000003 122 315.038 124.60000000000001 330.1 123.4 L330.1 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
+    <path d="M342.5 174 L342.5 122.9 C355.79 120.5 371.738 123.10000000000001 386.8 121.9 L386.8 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
+    <path d="M399 174 L399 95.2 C412.32 92.8 428.304 95.4 443.4 94.2 L443.4 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
+    <path d="M455.4 174 L455.4 34.5 C468.78 32.1 484.83599999999996 34.7 500 33.5 L500 174 Z" fill="url(#sketch-hatch)" stroke="#1f2937" stroke-width="1.6" opacity=".9"/>
   </g>
   <g fill="#1f2937" font-family="Georgia, serif">
     <text x="270" y="24" font-size="16" text-anchor="middle" opacity=".58">Citations (Google Scholar)</text>
@@ -37,10 +37,10 @@
     <text x="137.2" y="159.5" font-size="11" text-anchor="middle" opacity=".82">18</text>
     <text x="193.9" y="144.8" font-size="11" text-anchor="middle" opacity=".82">59</text>
     <text x="250.7" y="129.3" font-size="11" text-anchor="middle" opacity=".82">102</text>
-    <text x="307.4" y="116" font-size="11" text-anchor="middle" opacity=".82">139</text>
-    <text x="364.2" y="115.2" font-size="11" text-anchor="middle" opacity=".82">141</text>
-    <text x="420.9" y="86.1" font-size="11" text-anchor="middle" opacity=".82">222</text>
-    <text x="477.7" y="40.7" font-size="11" text-anchor="middle" opacity=".82">348</text>
+    <text x="307.4" y="114.9" font-size="11" text-anchor="middle" opacity=".82">142</text>
+    <text x="364.2" y="113.8" font-size="11" text-anchor="middle" opacity=".82">145</text>
+    <text x="420.9" y="86.4" font-size="11" text-anchor="middle" opacity=".82">221</text>
+    <text x="477.7" y="26" font-size="11" text-anchor="middle" opacity=".82">389</text>
     <text x="80.4" y="194" font-size="11" text-anchor="middle" opacity=".72">2019</text>
     <text x="137.2" y="194" font-size="11" text-anchor="middle" opacity=".72">2020</text>
     <text x="193.9" y="194" font-size="11" text-anchor="middle" opacity=".72">2021</text>
@@ -49,6 +49,6 @@
     <text x="364.2" y="194" font-size="11" text-anchor="middle" opacity=".72">2024</text>
     <text x="420.9" y="194" font-size="11" text-anchor="middle" opacity=".72">2025</text>
     <text x="477.7" y="194" font-size="11" text-anchor="middle" opacity=".72">2026</text>
-    <text x="279" y="258" font-size="16" text-anchor="middle" opacity=".58">(Total=1,056, h-index=18)</text>
+    <text x="279" y="258" font-size="16" text-anchor="middle" opacity=".58">(Total=1,105, h-index=18)</text>
   </g>
 </svg>
